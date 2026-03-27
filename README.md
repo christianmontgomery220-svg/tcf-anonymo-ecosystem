@@ -62,8 +62,7 @@ The grouping below reflects the current public repository structure.
 
 ### 5. Interface and Presentation Layer
 
-- [`readme-presentation-web`](https://github.com/christianmontgomery220-svg/readme-presentation-web)  
-  Web-based presentation/documentation repository.
+- `readme-presentation-web` *(private/internal repository)*
 
 - [`professional-presentation-generator`](https://github.com/christianmontgomery220-svg/professional-presentation-generator)  
   Presentation-generation support repository.
@@ -73,8 +72,7 @@ The grouping below reflects the current public repository structure.
 
 ### 6. Auxiliary and Conceptual Repositories
 
-- [`leitura-core-tcf`](https://github.com/christianmontgomery220-svg/leitura-core-tcf)  
-  Supporting repository related to the TCF core reading/presentation layer.
+- `leitura-core-tcf` *(private/internal repository)*
 
 - [`energia-sustentavel-slides`](https://github.com/christianmontgomery220-svg/energia-sustentavel-slides)  
   Supporting slide repository currently kept within the broader public ecosystem.
